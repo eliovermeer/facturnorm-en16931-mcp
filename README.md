@@ -23,9 +23,18 @@ Connect Claude Desktop, Cursor, Windsurf, VS Code, or Antigravity straight to th
 }
 ```
 
+- **Official MCP Registry ID**: `com.facturnorm/en16931-mcp`
 - **MCP Discovery Manifest**: [https://facturnorm.com/.well-known/mcp.json](https://facturnorm.com/.well-known/mcp.json)
 - **OpenAPI 3.1 Spec**: [https://facturnorm.com/openapi.json](https://facturnorm.com/openapi.json)
 - **Postman v2.1 Collection**: [https://facturnorm.com/facturnorm.postman_collection.json](https://facturnorm.com/facturnorm.postman_collection.json)
+
+## Install as an Agent Skill
+
+Install the bundled [Agent Skill](./skills/en16931-einvoice/SKILL.md) in Claude Code, Cursor, Codex, Windsurf, or Antigravity:
+
+```bash
+npx skills add eliovermeer/facturnorm-en16931-mcp
+```
 
 ## Local `stdio` Bridge Usage
 
