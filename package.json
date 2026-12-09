@@ -1,0 +1,31 @@
+{
+  "name": "facturnorm-en16931-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP (Model Context Protocol) bridge for FacturNorm EN 16931, XRechnung, ZUGFeRD, Factur-X, and Peppol validation and 100-code error lookup.",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "facturnorm-mcp": "./index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "en16931",
+    "xrechnung",
+    "zugferd",
+    "factur-x",
+    "peppol",
+    "einvoice"
+  ],
+  "homepage": "https://facturnorm.com/en/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/eliovermeer/facturnorm-en16931-mcp"
+  },
+  "author": "Elio Vermeer <support@facturnorm.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
