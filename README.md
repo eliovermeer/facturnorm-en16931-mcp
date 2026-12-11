@@ -3,10 +3,18 @@
 [![EN 16931 Validated](https://facturnorm.com/api/badge?standard=en16931)](https://facturnorm.com/en/developers)
 [![XRechnung 3.0](https://facturnorm.com/api/badge?standard=xrechnung)](https://facturnorm.com/de/validate)
 [![Factur-X 1.09](https://facturnorm.com/api/badge?standard=facturx)](https://facturnorm.com/fr/validate)
+[![Glama MCP Server](https://glama.ai/mcp/servers/eliovermeer/facturnorm-en16931-mcp/badge.svg)](https://glama.ai/mcp/servers/eliovermeer/facturnorm-en16931-mcp)
 
 Model Context Protocol (MCP) server and zero-dependency Node.js stdio bridge for **European e-invoicing compliance (EN 16931, German XRechnung 3.0 / KoSIT, ZUGFeRD 2.5, French Factur-X 1.09 / XP Z12-012, and Peppol BIS Billing 3.0)**.
 
 Operated by **FacturNorm** ([facturnorm.com](https://facturnorm.com), SINOEV LTD, EU-only servers with zero file retention).
+
+## Try Online on Glama
+
+Browse the full tool schemas, inspect the quality score, or test the server live in your browser via [MCP Inspector on Glama](https://glama.ai/mcp/servers/eliovermeer/facturnorm-en16931-mcp):
+
+- [FacturNorm EN 16931 MCP Server on Glama](https://glama.ai/mcp/servers/eliovermeer/facturnorm-en16931-mcp)
+- [FacturNorm Hosted MCP Connector on Glama](https://glama.ai/mcp/connectors/com.facturnorm/factur-norm-en-16931-mcp)
 
 ## Remote Streamable HTTP Endpoint (Zero Install)
 
