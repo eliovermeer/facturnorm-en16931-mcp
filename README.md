@@ -1,5 +1,7 @@
 # FacturNorm EN 16931 MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-eliovermeer-facturnorm-en16931-mcp-f0dd47b9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-eliovermeer-facturnorm-en16931-mcp-f0dd47b9)
+
 [![EN 16931 Validated](https://facturnorm.com/api/badge?standard=en16931)](https://facturnorm.com/en/developers)
 [![XRechnung 3.0](https://facturnorm.com/api/badge?standard=xrechnung)](https://facturnorm.com/de/validate)
 [![Factur-X 1.09](https://facturnorm.com/api/badge?standard=facturx)](https://facturnorm.com/fr/validate)
