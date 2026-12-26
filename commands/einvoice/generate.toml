@@ -1,0 +1,9 @@
+description = "Draft, pre-check, and compile a 0-Error ZUGFeRD 2.5, XRechnung 3.0, or Factur-X 1.09 invoice using FacturNorm."
+prompt = """
+Help the user create a 0-Error EN 16931 e-invoice based on: {{args}}
+
+Steps:
+1. Extract seller, buyer, invoice number, dates, currency, IBAN, and line items from {{args}} or any referenced workspace file. Ask only for missing mandatory fields (e.g. German Leitweg-ID for B2G or French seller/buyer SIREN+SIRET for Factur-X).
+2. Verify identifiers with `check_eu_vat_id`, `check_sepa_iban`, `check_leitweg_id`, or `check_siret_siren`, then run `check_invoice_draft` (free) until `redCount === 0`.
+3. Confirm target format (`zugferd-en16931`, `xrechnung-cii`, `xrechnung-ubl`, or `facturx-en16931`) and call `generate_einvoice` to return the 15-minute encrypted download URL (and inline XML for XRechnung). Note that failed runs deduct 0 credits.
+"""

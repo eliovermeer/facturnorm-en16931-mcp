@@ -1,7 +1,7 @@
 {
   "name": "facturnorm-en16931-mcp",
-  "version": "1.0.0",
-  "description": "Zero-dependency MCP (Model Context Protocol) bridge for FacturNorm EN 16931, XRechnung, ZUGFeRD, Factur-X, and Peppol validation and 100-code error lookup.",
+  "version": "2.0.0",
+  "description": "MCP server bridge, Gemini CLI Extension, Claude Code Plugin, and Agent Skill for EU EN 16931, XRechnung 3.0, ZUGFeRD 2.5, Factur-X 1.09, and Peppol validation and 0-Error compilation.",
   "type": "module",
   "main": "./index.mjs",
   "bin": {
@@ -11,6 +11,9 @@
     "mcp",
     "mcp-server",
     "model-context-protocol",
+    "gemini-cli-extension",
+    "claude-plugin",
+    "chatgpt-app",
     "en16931",
     "xrechnung",
     "zugferd",
@@ -18,7 +21,7 @@
     "peppol",
     "einvoice"
   ],
-  "homepage": "https://facturnorm.com/en/developers",
+  "homepage": "https://facturnorm.com/en/connect",
   "repository": {
     "type": "git",
     "url": "https://github.com/eliovermeer/facturnorm-en16931-mcp"

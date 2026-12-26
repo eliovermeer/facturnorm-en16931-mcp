@@ -1,0 +1,6 @@
+description = "Explain an EN 16931, KoSIT BR-DE, French BR-FR, Peppol, or veraPDF error code with exact XML fixes."
+prompt = """
+Look up and explain the EN 16931 / e-invoice rejection code: {{args}}
+
+Call `lookup_en16931_error` with code `{{args}}` and present the root cause, affected Business Terms (BT), broken vs. valid XML snippet, and guide URL clearly.
+"""

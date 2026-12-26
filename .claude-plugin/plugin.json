@@ -1,0 +1,29 @@
+{
+  "name": "facturnorm-einvoice",
+  "version": "2.0.0",
+  "description": "Deterministic EU EN 16931, German XRechnung 3.0 / ZUGFeRD 2.5, and French Factur-X 1.09 validation, error lookup, and 0-Error PDF/A-3b + XML compilation (EU-only, zero file retention).",
+  "author": {
+    "name": "Elio Vermeer (FacturNorm / SINOEV LTD)",
+    "email": "support@facturnorm.com",
+    "url": "https://facturnorm.com"
+  },
+  "homepage": "https://facturnorm.com/en/connect",
+  "repository": "https://github.com/eliovermeer/facturnorm-en16931-mcp",
+  "license": "MIT",
+  "keywords": [
+    "einvoice",
+    "en16931",
+    "zugferd",
+    "xrechnung",
+    "factur-x",
+    "peppol",
+    "mcp"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "facturnorm": {
+      "type": "http",
+      "url": "https://facturnorm.com/api/mcp"
+    }
+  }
+}

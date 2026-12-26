@@ -1,0 +1,20 @@
+{
+  "name": "facturnorm-einvoice",
+  "version": "2.0.0",
+  "description": "EU EN 16931 e-invoice validator, error lookup, and 0-Error ZUGFeRD 2.5 / XRechnung 3.0 / Factur-X 1.09 compiler (EU-only, zero file retention).",
+  "mcpServers": {
+    "facturnorm": {
+      "command": "node",
+      "args": ["${extensionPath}/index.mjs"],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "FacturNorm Personal API Key (optional)",
+      "description": "Optional Personal API Key (fn_live_...) from https://facturnorm.com/en/account to enable generate_einvoice (2 free trial exports included on new accounts) and 200/day validation limits. Leave blank for the 9 free validation and ID-lookup tools. [secret]",
+      "envVar": "FACTURNORM_API_KEY"
+    }
+  ]
+}

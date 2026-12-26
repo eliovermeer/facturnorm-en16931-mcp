@@ -1,0 +1,9 @@
+description = "Validate a local XML or ZUGFeRD/Factur-X PDF invoice against EN 16931, KoSIT XRechnung 3.0, BR-FR, and veraPDF PDF/A-3b."
+prompt = """
+Inspect and validate the user's invoice file or pasted content: {{args}}
+
+Steps:
+1. If {{args}} looks like a file path in the workspace, read the file. If it is `.xml`, call `validate_einvoice_xml` via the `facturnorm` MCP server. If it is `.pdf`, base64-encode it and call `validate_einvoice_pdf`.
+2. For each error or warning returned, call `lookup_en16931_error` to retrieve broken vs. valid XML snippets.
+3. Summarize the pass/fail verdict, standard/profile detected, and exact line/field fixes concisely.
+"""

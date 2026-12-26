@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 /**
- * Zero-dependency stdio MCP bridge for FacturNorm EN 16931 MCP Server.
- * Forwards JSON-RPC 2.0 requests over stdin/stdout to https://facturnorm.com/api/mcp
- * with fast local execution for identifier checks if offline.
+ * Zero-dependency stdio MCP bridge for FacturNorm EN 16931 MCP Server (v2.0.0).
+ * Forwards JSON-RPC 2.0 requests over stdin/stdout to https://facturnorm.com/api/mcp,
+ * attaching Authorization: Bearer <FACTURNORM_API_KEY> when configured.
  */
 import readline from "node:readline";
 
 const REMOTE_ENDPOINT = process.env.FACTURNORM_MCP_URL || "https://facturnorm.com/api/mcp";
+const API_KEY = (process.env.FACTURNORM_API_KEY || "").trim();
 
 const rl = readline.createInterface({
   input: process.stdin,
@@ -36,12 +37,17 @@ rl.on("line", async (line) => {
   }
 
   try {
+    const headers = {
+      "Content-Type": "application/json",
+      "User-Agent": "facturnorm-en16931-mcp/2.0.0",
+    };
+    if (API_KEY) {
+      headers.Authorization = `Bearer ${API_KEY}`;
+    }
+
     const res = await fetch(REMOTE_ENDPOINT, {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "User-Agent": "facturnorm-en16931-mcp/1.0.0",
-      },
+      headers,
       body: JSON.stringify(msg),
     });
     if (res.status === 204) return;
